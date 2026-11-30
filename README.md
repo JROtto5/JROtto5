@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I built: every finding has to survive an attempt to disprove it before anyone reads it |
-| **42 PRs merged upstream** | In 12 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox), plus 5 fixes maintainers built from my reports |
+| **43 PRs merged upstream** | In 12 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **94k lines · 1,190+ commits** | **Dragon Front**: a browser FPS I built from an empty folder, solo, with AI pair-programming under my review |
 | **~5k-line authoritative server** | My own Node netcode: binary delta snapshots, client prediction, lag compensation, bot backfill |
@@ -70,6 +70,7 @@ pipx install git+https://github.com/JROtto5/crucible
   <a href="https://github.com/JROtto5/upstream-card"><img src="assets/upstream-card.svg" alt="Merged pull requests in other people's open-source projects, by project" width="495"></a>
 </p>
 
+- **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the iridescence thin-film code, including its branch inside the glass lobe's Fresnel, is now left out of the WebGPU kernels when no material uses iridescence, the third guard from the maintainer's list; renders identical to main pixel for pixel. Merged after the maintainer regrouped the surface-record reads by feature. [#1023](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1023)
 - **[tox](https://github.com/tox-dev/tox)** (Python): a cycle in `depends` made the error list every environment tox walked through to find it, not just the cycle (`a | b | c` where only `b` and `c` form the loop), pointing users at an environment whose edit fixes nothing; the cycle search now returns only the loop, so the message reads `b | c`. Merged after the maintainer folded the new tests into a parametrized set. [#4479](https://github.com/tox-dev/tox/pull/4479)
 - **[Lutris](https://github.com/lutris/lutris)** (Python/GTK): with a modal dialog open (Help > About will do), the `lutris --submit-issue` window took no keyboard or mouse input until that dialog closed, because both windows shared GTK's default window group; the issue window now gets its own group, as Lutris's modeless dialogs already do. Fixes a bug reported in 2024; key presses reached the window 0/3 times before and 3/3 after. [#7038](https://github.com/lutris/lutris/pull/7038), merged as submitted.
 - **[Lutris](https://github.com/lutris/lutris)** (Python/GTK): if the main window failed to open at startup, clicking the tray icon raised an `AttributeError` (and the error dialog failed too, since it needs that window); a click now retries building the window and starts the runtime updates as a normal launch does. Second half of the #7029 fix; 3 new tests, 2 fail on master. [#7035](https://github.com/lutris/lutris/pull/7035), merged as submitted.
