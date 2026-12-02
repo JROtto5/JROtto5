@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I built: every finding has to survive an attempt to disprove it before anyone reads it |
-| **45 PRs merged upstream** | In 12 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox), plus 5 fixes maintainers built from my reports |
+| **46 PRs merged upstream** | In 12 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **94k lines · 1,190+ commits** | **Dragon Front**: a browser FPS I built from an empty folder, solo, with AI pair-programming under my review |
 | **~5k-line authoritative server** | My own Node netcode: binary delta snapshots, client prediction, lag compensation, bot backfill |
@@ -70,6 +70,7 @@ pipx install git+https://github.com/JROtto5/crucible
   <a href="https://github.com/JROtto5/upstream-card"><img src="assets/upstream-card.svg" alt="Merged pull requests in other people's open-source projects, by project" width="495"></a>
 </p>
 
+- **[Lutris](https://github.com/lutris/lutris)** (Python): when GitHub's CDN answered a runtime download with a non-standard `618 jwt:expired` status, Lutris saved the HTML error page as the umu archive and every Windows install stopped at "Install umu to use Proton"; any non-2xx status is now an HTTP error, retried three times and never written to disk. Fixes #7045; the new test fails on master. [#7046](https://github.com/lutris/lutris/pull/7046), merged.
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the anisotropy direction read and tangent frame are now left out of the WebGPU kernels when no material uses anisotropy, the fourth guard from the maintainer's list; megakernel 13.8 to 15.3 samples/s without anisotropy, renders identical to main pixel for pixel. Merged after one review round. [#1034](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1034)
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the iridescence thin-film code, including its branch inside the glass lobe's Fresnel, is now left out of the WebGPU kernels when no material uses iridescence, the third guard from the maintainer's list; renders identical to main pixel for pixel. Merged after the maintainer regrouped the surface-record reads by feature. [#1023](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1023)
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the sheen lobe, and the sheen and clearcoat texture reads and frame setup, are now left out of the WebGPU kernels when no material uses them, so a scene without clearcoat no longer builds a clearcoat frame at all; renders identical to main pixel for pixel. Merged after two review rounds; the maintainer suggested a layer-based BRDF system as the next step. [#1020](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1020)
