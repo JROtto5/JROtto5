@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I built: every finding has to survive an attempt to disprove it before anyone reads it |
-| **48 PRs merged upstream** | In 13 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin), plus 5 fixes maintainers built from my reports |
+| **49 PRs merged upstream** | In 13 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **94k lines · 1,190+ commits** | **Dragon Front**: a browser FPS I built from an empty folder, solo, with AI pair-programming under my review |
 | **~5k-line authoritative server** | My own Node netcode: binary delta snapshots, client prediction, lag compensation, bot backfill |
@@ -71,6 +71,7 @@ pipx install git+https://github.com/JROtto5/crucible
 </p>
 
 - **[atuin](https://github.com/atuinsh/atuin)** (Rust): importing fish history turned a literal `\n` inside a command into a real newline, so `printf 'a\nb'` or `cd C:\new` came back split over two lines; the importer now reads each escape in one pass, as fish does. 3 of the 6 new test cases fail on main. Approved by the atuin lead the day it opened. [#4825](https://github.com/atuinsh/atuin/pull/4825)
+- **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the wavefront path tracer now skips its subsurface walk dispatches when no material scatters light, the last guard on the maintainer's list; wavefront 16.9 to 17.6 samples/s without subsurface scattering, renders identical to main pixel for pixel. Merged as submitted. [#1049](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1049)
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the transmission lobe, plus the thin wall and dispersion code that only applies with it, is now left out of the WebGPU kernels when no material uses transmission; 11.7 KB less megakernel WGSL in that case, renders identical to main pixel for pixel. Merged after one review round. [#1045](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1045)
 - **[Lutris](https://github.com/lutris/lutris)** (Python): when GitHub's CDN answered a runtime download with a non-standard `618 jwt:expired` status, Lutris saved the HTML error page as the umu archive and every Windows install stopped at "Install umu to use Proton"; any non-2xx status is now an HTTP error, retried three times and never written to disk. Fixes #7045; the new test fails on master. [#7046](https://github.com/lutris/lutris/pull/7046), merged.
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the anisotropy direction read and tangent frame are now left out of the WebGPU kernels when no material uses anisotropy, the fourth guard from the maintainer's list; megakernel 13.8 to 15.3 samples/s without anisotropy, renders identical to main pixel for pixel. Merged after one review round. [#1034](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1034)
