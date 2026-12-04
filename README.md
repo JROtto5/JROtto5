@@ -17,7 +17,7 @@
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I built: every finding has to survive an attempt to disprove it before anyone reads it |
-| **50 PRs merged upstream** | In 13 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin), plus 5 fixes maintainers built from my reports |
+| **51 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **94k lines · 1,190+ commits** | **Dragon Front**: a browser FPS I built from an empty folder, solo, with AI pair-programming under my review |
 | **~5k-line authoritative server** | My own Node netcode: binary delta snapshots, client prediction, lag compensation, bot backfill |
@@ -70,6 +70,7 @@ pipx install git+https://github.com/JROtto5/crucible
   <a href="https://github.com/JROtto5/upstream-card"><img src="assets/upstream-card.svg" alt="Merged pull requests in other people's open-source projects, by project" width="495"></a>
 </p>
 
+- **[pest](https://github.com/pest-parser/pest)** (Rust): a grammar with an escape that doesn't unescape (`"\u{110000}"`, `"\u{D800}"`) or a `PEEK[..]` index past `i32` made `pest_meta` panic instead of reporting a grammar error; these now give an error on the literal's span, with the messages pest already used. Four of the panics from the issue and three more cases now give errors, with one test per case. Merged after one review round. [#1245](https://github.com/pest-parser/pest/pull/1245)
 - **[atuin](https://github.com/atuinsh/atuin)** (Rust): importing fish history turned a literal `\n` inside a command into a real newline, so `printf 'a\nb'` or `cd C:\new` came back split over two lines; the importer now reads each escape in one pass, as fish does. 3 of the 6 new test cases fail on main. Approved by the atuin lead the day it opened. [#4825](https://github.com/atuinsh/atuin/pull/4825)
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the emissive triangle light sampling is now left out of the WebGPU kernels when no material emits light; renders identical to main pixel for pixel, cold compile to first frame 9.0 to 7.6 s on the wavefront path tracer and 12.5 to 11.7 s on the megakernel. [#1050](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1050)
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the wavefront path tracer now skips its subsurface walk dispatches when no material scatters light, the last guard on the maintainer's list; wavefront 16.9 to 17.6 samples/s without subsurface scattering, renders identical to main pixel for pixel. Merged as submitted. [#1049](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1049)
