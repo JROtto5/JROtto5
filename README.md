@@ -18,7 +18,7 @@
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
 | **53 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
-| **Production platform** | By day I build and run a production compliance platform: Postgres, AWS Lambda, TypeScript/React and the team's AI tooling |
+| **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
 
 <p align="center">
@@ -146,15 +146,22 @@ pipx install git+https://github.com/JROtto5/crucible
 
 ## Experience
 
-**Product engineer · production compliance platform** (current)
-I build and run the platform end to end: Postgres (Supabase) with the business logic in the database, scheduled and queue-driven AWS Lambda jobs in Python, TypeScript/React clients, and the AI development tooling the team uses to ship it.
+**AI & platform engineering · a SaaS telecom company** (current)
+- Designed and run a production compliance and remediation platform on Postgres (Supabase) and AWS Lambda. The business rules live in one place, database functions behind row-level security, and every web app, scheduled job, partner integration and customer email is a thin client of them.
+- Built and operate the serverless back end: Python Lambdas on AWS SAM, EventBridge schedules, SQS fan-out queues and CloudWatch alarms that page on-call. Deploys are release-driven through GitHub Actions, and migrations apply from CI.
+- Led the AI tooling rollout for the engineering team: an AI code-review service that reviews every pull request across the company's repositories, an AI visual-QA tool that tests a PR in a disposable copy of the app and returns before/after screenshots, and an agent build pipeline that writes, tests and reviews code behind human approval gates.
+- Built MCP (Model Context Protocol) servers so partners, staff and AI agents can query the platform safely, with scoped, revocable, read-only keys. Each tool relays a database function instead of re-implementing the logic.
+- Own the React/TypeScript operations dashboard the support team uses daily, and a partner-facing REST API with an OpenAPI contract and drift checks in CI. I also lead on-call and incident response: alerting, runbooks and write-ups with durable fixes.
 
-<sub>Proprietary work, so no internals here. I'm glad to talk about it in person.</sub>
+<sub>Proprietary work, so no internals or numbers here. I'm glad to talk about it in person.</sub>
 
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
 **Open-source contributor** · 53 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+
+
+**Stack I use daily:** Python, TypeScript/JavaScript, SQL (PL/pgSQL) · PostgreSQL/Supabase (migrations, row-level security, PostgREST) · AWS Lambda, SAM, EventBridge, SQS, CloudWatch · React, Vite, Tailwind, shadcn/ui · Vercel · GitHub Actions, Docker, pytest, Playwright · LLM agents, MCP servers, eval harnesses
 
 ---
 
