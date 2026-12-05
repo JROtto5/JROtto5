@@ -165,7 +165,7 @@ I design, evaluate and release an AI code reviewer. Changes are measured against
 **Open-source contributor** · 53 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
-**Education:** University of Dayton, accounting degree, 2023
+**Education:** University of Dayton, B.S.B.A. in Accounting, 2023
 
 **Stack I use daily:** Python, TypeScript/JavaScript, SQL (PL/pgSQL) · PostgreSQL/Supabase (migrations, row-level security, PostgREST) · AWS Lambda, SAM, EventBridge, SQS, CloudWatch · React, Vite, Tailwind, shadcn/ui · Vercel · GitHub Actions, Docker, pytest, Playwright · LLM agents, MCP servers, eval harnesses
 
