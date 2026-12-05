@@ -156,7 +156,8 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <sub>Proprietary work, so no internals here. I'm glad to talk about it in person.</sub>
 
-**PwC** · before May 2025
+**Financial audit · PwC** · 2024 – May 2025
+- Financial statement audits of the Federal Reserve Bank of Cincinnati: every quarterly audit and the year-end audit from 2024 until May 2025.
 
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
