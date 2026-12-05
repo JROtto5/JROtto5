@@ -146,20 +146,25 @@ pipx install git+https://github.com/JROtto5/crucible
 
 ## Experience
 
-**AI & platform engineering · a SaaS telecom company** (current)
+**Developer, Automation & AI · a SaaS telecom company** · May 2025 – present
+<sub>A team of 10 in a company of about 50.</sub>
 - Designed and run a production compliance and remediation platform on Postgres (Supabase) and AWS Lambda. The business rules live in one place, database functions behind row-level security, and every web app, scheduled job, partner integration and customer email is a thin client of them.
 - Built and operate the serverless back end: Python Lambdas on AWS SAM, EventBridge schedules, SQS fan-out queues and CloudWatch alarms that page on-call. Deploys are release-driven through GitHub Actions, and migrations apply from CI.
 - Led the AI tooling rollout for the engineering team: an AI code-review service that reviews every pull request across the company's repositories, an AI visual-QA tool that tests a PR in a disposable copy of the app and returns before/after screenshots, and an agent build pipeline that writes, tests and reviews code behind human approval gates.
 - Built MCP (Model Context Protocol) servers so partners, staff and AI agents can query the platform safely, with scoped, revocable, read-only keys. Each tool relays a database function instead of re-implementing the logic.
 - Own the React/TypeScript operations dashboard the support team uses daily, and a partner-facing REST API with an OpenAPI contract and drift checks in CI. I also lead on-call and incident response: alerting, runbooks and write-ups with durable fixes.
 
-<sub>Proprietary work, so no internals or numbers here. I'm glad to talk about it in person.</sub>
+<sub>Proprietary work, so no internals here. I'm glad to talk about it in person.</sub>
+
+**PwC** · before May 2025
 
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
 **Open-source contributor** · 53 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
+
+**Education:** University of Dayton, accounting degree, 2023
 
 **Stack I use daily:** Python, TypeScript/JavaScript, SQL (PL/pgSQL) · PostgreSQL/Supabase (migrations, row-level security, PostgREST) · AWS Lambda, SAM, EventBridge, SQS, CloudWatch · React, Vite, Tailwind, shadcn/ui · Vercel · GitHub Actions, Docker, pytest, Playwright · LLM agents, MCP servers, eval harnesses
 
