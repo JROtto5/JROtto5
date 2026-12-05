@@ -1,49 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="JROtto5: product engineer and game developer. AI dev tooling, data platforms, real-time netcode, Linux." width="100%">
+  <img src="assets/banner.svg" alt="JROtto5: product engineer. AI dev tooling, data platforms, open source, Linux." width="100%">
 </p>
 
 <p align="center">
-  <b>I'm a product engineer who builds production systems end to end: AI dev tooling, data platforms on Postgres and AWS, and the real-time apps on top.</b><br>
-  By day I build a production compliance platform and the AI tooling around it. On nights and weekends I'm building a browser FPS with its own authoritative multiplayer server.
+  <b>I'm a product engineer who builds production systems end to end: AI developer tooling, data platforms on Postgres and AWS, and the apps on top.</b><br>
+  I maintain <a href="https://github.com/JROtto5/crucible">crucible</a>, an open-source AI code reviewer, and I fix bugs in the open-source tools I use every day.
 </p>
 
 <p align="center">
-  <a href="https://www.dotslayer.live"><img src="https://img.shields.io/badge/▶_PLAY-DOTSLAYER-00c8ff?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="https://jrotto5.github.io/neon-spin/"><img src="https://img.shields.io/badge/▶_PLAY-NEON_SPIN-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/53_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="https://github.com/JROtto5/sith-os"><img src="https://img.shields.io/badge/SOURCE-SITH_OS-8b5cf6?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
-| **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I built: every finding has to survive an attempt to disprove it before anyone reads it |
+| **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
 | **53 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
-| **94k lines · 1,190+ commits** | **Dragon Front**: a browser FPS I built from an empty folder, solo, with AI pair-programming under my review |
-| **~5k-line authoritative server** | My own Node netcode: binary delta snapshots, client prediction, lag compensation, bot backfill |
-| **4 live apps you can open now** | DotSlayer, NEON SPIN, The Edge Board, Draft War Room, plus my own Arch Linux distro |
+| **Production platform** | By day I build and run a production compliance platform: Postgres, AWS Lambda, TypeScript/React and the team's AI tooling |
+| **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
 
 <p align="center">
-  <a href="#crucible"><img src="assets/nav/crucible.svg" alt="crucible" height="38"></a>
-  <a href="#activity"><img src="assets/nav/activity.svg" alt="Activity" height="38"></a>
-  <a href="#how-id-work-with-your-team"><img src="assets/nav/howiwork.svg" alt="How I work" height="38"></a>
-  <a href="#dragon-front"><img src="assets/nav/dragon-front.svg" alt="Dragon Front" height="38"></a>
-  <a href="#production-engineering"><img src="assets/nav/production.svg" alt="Production engineering" height="38"></a>
-  <a href="#products"><img src="assets/nav/products.svg" alt="Products" height="38"></a>
-  <a href="#games--creative-code"><img src="assets/nav/games.svg" alt="Games & creative code" height="38"></a>
-  <a href="#linux"><img src="assets/nav/linux.svg" alt="Linux" height="38"></a>
+  <b><a href="#crucible">crucible</a></b> ·
+  <b><a href="#selected-open-source-contributions">Open source</a></b> ·
+  <b><a href="#experience">Experience</a></b> ·
+  <b><a href="#activity">Activity</a></b> ·
+  <b><a href="#how-id-work-with-your-team">How I work</a></b> ·
+  <b><a href="#products--tools">Products</a></b> ·
+  <b><a href="#linux">Linux</a></b> ·
+  <b><a href="#games">Games</a></b>
 </p>
-
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="assets/cards/crucible.svg" width="49%" alt="crucible"></a>
-  <a href="case-studies/dragon-front.md"><img src="assets/cards/dragon-front.svg" width="49%" alt="Dragon Front"></a>
-  <a href="https://github.com/JROtto5/dot-universe"><img src="assets/cards/dot-universe.svg" width="49%" alt="Dot Universe"></a>
   <a href="https://github.com/JROtto5/nfl-edge"><img src="assets/cards/nfl-edge.svg" width="49%" alt="The Edge Board"></a>
   <a href="https://github.com/JROtto5/draft-war-room"><img src="assets/cards/draft-war-room.svg" width="49%" alt="Draft War Room"></a>
   <a href="https://github.com/JROtto5/sith-os"><img src="assets/cards/sith-os.svg" width="49%" alt="Sith OS"></a>
-  <a href="https://github.com/JROtto5/neon-spin"><img src="assets/cards/neon-spin.svg" width="49%" alt="NEON SPIN"></a>
 </p>
+
+---
 
 ## crucible
 
@@ -64,11 +60,32 @@
 pipx install git+https://github.com/JROtto5/crucible
 ```
 
+---
+
 ## Selected open-source contributions
 
 <p align="center">
   <a href="https://github.com/JROtto5/upstream-card"><img src="assets/upstream-card.svg" alt="Merged pull requests in other people's open-source projects, by project" width="495"></a>
 </p>
+
+**Highlights**
+
+| Project | What I fixed or built | PR |
+|---|---|---|
+| **three-gpu-pathtracer** (WebGPU) | Per-scene feature detection so the path-tracing kernels leave out unused material code: 28.9 → 38.5 samples/s on a fog-free scene, renders identical pixel for pixel. The maintainer asked for the same guard on six more features, and all of them merged | [#1010](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1010) |
+| **atuin** (Rust) | Fish history import split commands with a literal `\n` over two lines; the importer now reads each escape in one pass, as fish does. Approved by the project lead | [#4825](https://github.com/atuinsh/atuin/pull/4825) |
+| **colyseus** (TypeScript) | The matchmaker told clients a room was "already full" whatever the real failure was. Released in `@colyseus/core` 0.18.28 | [#1001](https://github.com/colyseus/colyseus/pull/1001) |
+| **Lutris** (Python/GTK) | A 0.5.23 regression that could stop the main window from opening at all. Reworked to the maintainer's smaller design | [#7031](https://github.com/lutris/lutris/pull/7031) |
+| **GitPython** | `Submodule.update()` ignored Git's `branch = .` rule. Eight merged fixes in this project, each with a test that fails on the old code under both backends | [#2362](https://github.com/gitpython-developers/GitPython/pull/2362) |
+| **MangoHud** (C++) | A segfault when an X11 app calls `eglGetDisplay()`: 5/5 crashes on master, 0/5 with the fix, on NVIDIA and Mesa | [#2226](https://github.com/flightlessmango/MangoHud/pull/2226) |
+| **pest** (Rust) | Malformed grammar escapes made `pest_meta` panic; they now report a grammar error on the literal's span | [#1245](https://github.com/pest-parser/pest/pull/1245) |
+
+**Credited in maintainers' own fixes:** a Lutris bug open for 2½ years, fixed by its maintainer from my diagnosis ("I never figured out what was going on there", [#5258](https://github.com/lutris/lutris/issues/5258)); Janus AudioBridge, where my 22-minute stream test confirmed the sequence-wrap fix before merge ([#3706](https://github.com/meetecho/janus-gateway/pull/3706)); FreeSWITCH, where my test caught a regression in an Opus negotiation change and my case went into its unit tests ([#3064](https://github.com/signalwire/freeswitch/pull/3064)); and Valve's gamescope ([`Reported-by`](https://github.com/ValveSoftware/gamescope/pull/2541#issuecomment-6690538950)).
+
+<details>
+<summary><b>All merged PRs, with details</b> (newest first)</summary>
+
+<!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
 - **[pest](https://github.com/pest-parser/pest)** (Rust): a grammar with an escape that doesn't unescape (`"\u{110000}"`, `"\u{D800}"`) or a `PEEK[..]` index past `i32` made `pest_meta` panic instead of reporting a grammar error; these now give an error on the literal's span, with the messages pest already used. Four of the panics from the issue and three more cases now give errors, with one test per case. Merged after one review round. [#1245](https://github.com/pest-parser/pest/pull/1245)
 - **[atuin](https://github.com/atuinsh/atuin)** (Rust): importing fish history turned a literal `\n` inside a command into a real newline, so `printf 'a\nb'` or `cd C:\new` came back split over two lines; the importer now reads each escape in one pass, as fish does. 3 of the 6 new test cases fail on main. Approved by the atuin lead the day it opened. [#4825](https://github.com/atuinsh/atuin/pull/4825)
@@ -123,7 +140,21 @@ pipx install git+https://github.com/JROtto5/crucible
 - **[MangoHud](https://github.com/flightlessmango/MangoHud)**: added `cpu_max_core_load`, so a single-thread bottleneck shows up next to the averaged CPU load. [#2198](https://github.com/flightlessmango/MangoHud/pull/2198), merged.
 - **[colyseus/schema](https://github.com/colyseus/schema)**: found an `ArraySchema.sort()` client desync with a differential fuzzer; co-author of the fix in 5.0.44, with my regression tests in the release ([#250](https://github.com/colyseus/schema/pull/250)). Also reported a `splice()` desync, fixed in 5.0.45 ([#252](https://github.com/colyseus/schema/issues/252)).
 
-**Credited in maintainers' own fixes:** a Lutris bug open for 2½ years, fixed by its maintainer from my diagnosis ("I never figured out what was going on there", [#5258](https://github.com/lutris/lutris/issues/5258)); Janus AudioBridge, where my 22-minute stream test confirmed the sequence-wrap fix before merge ([#3706](https://github.com/meetecho/janus-gateway/pull/3706)); FreeSWITCH, where my test caught a regression in an Opus negotiation change and my case went into its unit tests ([#3064](https://github.com/signalwire/freeswitch/pull/3064)); and Valve's gamescope ([`Reported-by`](https://github.com/ValveSoftware/gamescope/pull/2541#issuecomment-6690538950)).
+</details>
+
+---
+
+## Experience
+
+**Product engineer · production compliance platform** (current)
+I build and run the platform end to end: Postgres (Supabase) with the business logic in the database, scheduled and queue-driven AWS Lambda jobs in Python, TypeScript/React clients, and the AI development tooling the team uses to ship it.
+
+<sub>Proprietary work, so no internals here. I'm glad to talk about it in person.</sub>
+
+**Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
+I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
+
+**Open-source contributor** · 53 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 ---
 
@@ -143,16 +174,69 @@ pipx install git+https://github.com/JROtto5/crucible
 
 ## How I'd work with your team
 
-- **I write it down first.** Dragon Front has 35 design docs. At work, changes to customer-facing paths start with a short design note and a golden-output diff.
-- **I test like a player.** Headless bots play my game and screenshot every match; I'd bring that habit to your QA and perf budgets.
+- **I write it down first.** Changes to customer-facing paths start with a short design note and a golden-output diff.
+- **I reproduce before I fix.** Every upstream PR above comes with a test that fails on the old code, or a measured before/after.
 - **I measure before I automate.** Shadow mode, precision targets, then rollout.
 - **I work across the whole stack**: rendering and netcode, Postgres and AWS, kernel and driver debugging.
 - **I use AI tools with guardrails**, and I can tell you exactly where they help and where they don't.
 
+---
+
+## Products & tools
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+### 📊 [The Edge Board](https://nfl-edge-kappa.vercel.app) · [source](https://github.com/JROtto5/nfl-edge)
+A sports forecasting system for the NFL and college football with a **public, self-grading track record**. It's an installable PWA.
+- **~30 measured signals** (weather, role-weighted injuries, line movement, rest, live in-game pace), combined by evidence weight. When signals conflict, the board shows the conflict instead of hiding it.
+- **Its own model**: least-squares power ratings blended with a matchup model and adjusted for injuries.
+- **Audited record**: every prediction is frozen when published and graded against the final score and closing line, with a per-signal self-audit.
+- **It abstains** when no signal clears the threshold, instead of ranking the least-bad option.
+
+<sub>JS · Vercel serverless + cron grading · Vercel Blob · web push · MIT</sub>
+
+</td>
+<td width="38%" valign="top">
+<img src="assets/edge-power.jpg" width="100%" alt="The Edge Board: model power ratings">
+</td>
+</tr>
+</table>
+
+**🃏 [upstream-card](https://github.com/JROtto5/upstream-card)**: a GitHub Action and CLI that turns your merged PRs in other people's projects into a profile card (the one above). It counts public repos only, splits GitHub's 1,000-result search cap into date windows, and has zero dependencies.
+
+**🏈 [Draft War Room](https://github.com/JROtto5/draft-war-room)**: a fantasy-football decision tool. It runs Monte Carlo survival and title odds, builds a start/sit consensus across three providers, and has a waiver radar and trade sims. It's an MIT-licensed, zero-build PWA that auto-deploys to Vercel.
+
+**✂️ Clipper**: paste a video link and get vertical, captioned highlight Shorts. Claude picks the moments from the transcript, FFmpeg renders them, and the YouTube Data API uploads them as drafts. Re-runs are idempotent and cached.
 
 ---
 
-## Dragon Front
+## Linux
+
+### [SITH OS](https://github.com/JROtto5/sith-os): my own Arch Linux distribution
+It's built with `archiso`: an installable live ISO with a Calamares graphical installer, **~240 curated packages and 11 custom commands**, themed end to end from bootloader to Plymouth, SDDM, KDE Plasma and the Kitty terminal.
+
+I daily-drive Arch on a 4-monitor RTX 5070 Ti workstation, write my own **Plasma 6 widgets** and **KWin effect patches**, and debug the kernel/driver/compositor stack myself. One example: tracing a multi-monitor lag problem to an nvidia-open driver regression that dropped the GPU's PCIe link to Gen 1.
+
+---
+
+## Games
+
+What I build for fun: a browser FPS with its own multiplayer server, browser games you can play now, and a short film rendered from code.
+
+<p align="center">
+  <a href="https://www.dotslayer.live"><img src="https://img.shields.io/badge/▶_PLAY-DOTSLAYER-00c8ff?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="https://jrotto5.github.io/neon-spin/"><img src="https://img.shields.io/badge/▶_PLAY-NEON_SPIN-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
+</p>
+
+<p align="center">
+  <a href="case-studies/dragon-front.md"><img src="assets/cards/dragon-front.svg" width="49%" alt="Dragon Front"></a>
+  <a href="https://github.com/JROtto5/dot-universe"><img src="assets/cards/dot-universe.svg" width="49%" alt="Dot Universe"></a>
+  <a href="https://github.com/JROtto5/neon-spin"><img src="assets/cards/neon-spin.svg" width="49%" alt="NEON SPIN"></a>
+</p>
+
+### Dragon Front
 
 <p align="center">
   <img src="assets/dragon-front-trailer.webp" alt="Dragon Front trailer: Forbidden Court, Neon Kowloon, Great Wall Pass" width="100%">
@@ -179,49 +263,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 **→ [Read the engineering case study](case-studies/dragon-front.md)**: the netcode, the bot AI, rendering budgets and automated playtesting. I'm happy to demo it live.
 
----
-
-## Production engineering
-
-**Day job.** I build and run a production compliance platform end to end: Postgres (Supabase) with the business logic in the database, scheduled and queue-driven AWS Lambda jobs in Python, TypeScript/React clients, and the AI development tooling the team uses to ship it.
-
-<sub>Proprietary work, so no details here. I'm glad to talk about it in person.</sub>
-
----
-
-## Products
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-### 📊 [The Edge Board](https://nfl-edge-kappa.vercel.app) · [source](https://github.com/JROtto5/nfl-edge)
-A sports forecasting system for the NFL and college football with a **public, self-grading track record**. It's an installable PWA.
-- **~30 measured signals** (weather, role-weighted injuries, line movement, rest, live in-game pace), combined by evidence weight. When signals conflict, the board shows the conflict instead of hiding it.
-- **Its own model**: least-squares power ratings blended with a matchup model and adjusted for injuries.
-- **Audited record**: every prediction is frozen when published and graded against the final score and closing line, with a per-signal self-audit.
-- **It abstains** when no signal clears the threshold, instead of ranking the least-bad option.
-
-<sub>JS · Vercel serverless + cron grading · Vercel Blob · web push · MIT</sub>
-
-</td>
-<td width="38%" valign="top">
-<img src="assets/edge-power.jpg" width="100%" alt="The Edge Board: model power ratings">
-</td>
-</tr>
-</table>
-
-**🔬 [crucible](#crucible)**: my open-source AI PR reviewer ([details above](#crucible)).
-
-**🃏 [upstream-card](https://github.com/JROtto5/upstream-card)**: a GitHub Action and CLI that turns your merged PRs in other people's projects into a profile card (the one above). It counts public repos only, splits GitHub's 1,000-result search cap into date windows, and has zero dependencies.
-
-**🏈 [Draft War Room](https://github.com/JROtto5/draft-war-room)**: a fantasy-football decision tool. It runs Monte Carlo survival and title odds, builds a start/sit consensus across three providers, and has a waiver radar and trade sims. It's an MIT-licensed, zero-build PWA that auto-deploys to Vercel.
-
-**✂️ Clipper**: paste a video link and get vertical, captioned highlight Shorts. Claude picks the moments from the transcript, FFmpeg renders them, and the YouTube Data API uploads them as drafts. Re-runs are idempotent and cached.
-
----
-
-## Games & creative code
+### More games & creative code
 
 <table>
 <tr>
@@ -251,15 +293,6 @@ A **4-minute animated short** where every frame is drawn in Python (pycairo + nu
 </table>
 
 ---
-
-## Linux
-
-### [SITH OS](https://github.com/JROtto5/sith-os): my own Arch Linux distribution
-It's built with `archiso`: an installable live ISO with a Calamares graphical installer, **~240 curated packages and 11 custom commands**, themed end to end from bootloader to Plymouth, SDDM, KDE Plasma and the Kitty terminal.
-
-I daily-drive Arch on a 4-monitor RTX 5070 Ti workstation, write my own **Plasma 6 widgets** and **KWin effect patches**, and debug the kernel/driver/compositor stack myself. One example: tracing a multi-monitor lag problem to an nvidia-open driver regression that dropped the GPU's PCIe link to Gen 1.
-
----
 <p align="center">
-  <b>Open to product engineering, platform and game dev roles.</b> I'm happy to demo Dragon Front or walk through any architecture above.
+  <b>Open to product engineering, platform and game dev roles.</b> I'm happy to walk through crucible, my upstream work or any architecture above.
 </p>
