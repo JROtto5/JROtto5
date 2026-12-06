@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/54_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/55_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **54 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
+| **55 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[Lutris](https://github.com/lutris/lutris)** (Python): with desktop integration off (the default), Lutris replaced a Wine shell folder the user had linked elsewhere, such as a relative `Documents -> ../../../../../Documents` shared between prefixes, with an empty folder at launch; it now replaces only the absolute links Wine and Lutris make, plus dangling ones. Fixes #4410, open since 2022; the new keep-link tests fail on master. [#7014](https://github.com/lutris/lutris/pull/7014), merged as submitted ("OK, this looks pretty solid").
 - **[Lutris](https://github.com/lutris/lutris)** (Python): when the GOG downloader (gogdl) crashed, the install error showed only its generic last line, `Failed to execute script 'cli' due to unhandled exception!`; it now names the exception (e.g. `json.decoder.JSONDecodeError: ...`) and logs the full traceback. The 4 new tests fail on master. [#7058](https://github.com/lutris/lutris/pull/7058), merged as submitted an hour after opening ("This is worth having").
 - **[pest](https://github.com/pest-parser/pest)** (Rust): a grammar with an escape that doesn't unescape (`"\u{110000}"`, `"\u{D800}"`) or a `PEEK[..]` index past `i32` made `pest_meta` panic instead of reporting a grammar error; these now give an error on the literal's span, with the messages pest already used. Four of the panics from the issue and three more cases now give errors, with one test per case. Merged after one review round. [#1245](https://github.com/pest-parser/pest/pull/1245)
 - **[atuin](https://github.com/atuinsh/atuin)** (Rust): importing fish history turned a literal `\n` inside a command into a real newline, so `printf 'a\nb'` or `cd C:\new` came back split over two lines; the importer now reads each escape in one pass, as fish does. 3 of the 6 new test cases fail on main. Approved by the atuin lead the day it opened. [#4825](https://github.com/atuinsh/atuin/pull/4825)
@@ -163,7 +164,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 54 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 55 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
