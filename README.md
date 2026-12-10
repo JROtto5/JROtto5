@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/60_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/61_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **60 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
+| **61 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt)** (Python): when fetching a tool's releases failed (a Codeberg 503 HTML page gave `JSONDecodeError`, an unreachable host `ConnectionError`), the install dialog stayed locked with its dropdowns and Install button disabled until closed; it now shows a warning naming the tool and unlocks with an empty list. New dialog tests, 192 passing. [#685](https://github.com/DavidoTek/ProtonUp-Qt/pull/685), merged as submitted.
 - **[MangoHud](https://github.com/flightlessmango/MangoHud)** (C++): added RAM temperature to the rewrite on the `next` branch: `[RAM, TEMP]` reports the hottest DDR5 module from the spd5118 hwmon driver (38 °C for four modules at 36.75 to 38.25 °C), and the cell stays empty when no module has a readable sensor. [#2251](https://github.com/flightlessmango/MangoHud/pull/2251), merged as submitted.
 - **[MangoHud](https://github.com/flightlessmango/MangoHud)** (C++): brought the `cpu_sensor` option (formerly `cpu_custom_temp_sensor`) to the `next` branch: `<hwmon name>,<input>` picks the CPU temperature sensor ahead of the built-in list, falls back with a warning when it is missing, and re-applies when the config reloads. Tested on an i9-14900KF with an NVMe sensor swapped in live. [#2229](https://github.com/flightlessmango/MangoHud/pull/2229), merged after the rename and the squash the maintainer asked for.
 - **[colyseus/schema](https://github.com/colyseus/schema)** (TypeScript): with `useDefineForClassFields` on (TypeScript's default for ES2022+ targets), class fields hid the accessors `@type()` puts on the prototype, so state changes were never synced and `encode()` later crashed with an unrelated `Symbol.metadata` error. The encoder now names the field and the tsconfig fix up front (an error for the root state, a one-time warning for child schemas), with no change in the benchmarks. Merged with the maintainer's follow-ups and released in 5.0.53. [#256](https://github.com/colyseus/schema/pull/256)
@@ -169,7 +170,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 60 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 61 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
