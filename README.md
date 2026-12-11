@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/63_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/64_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **63 PRs merged upstream** | In 14 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest), plus 5 fixes maintainers built from my reports |
+| **64 PRs merged upstream** | In 15 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[luma.gl](https://github.com/visgl/luma.gl)** (TypeScript): glTF models that store normals as normalized 8- or 16-bit three-component vectors (`KHR_mesh_quantization`, e.g. Khronos `MeshoptCubeTest`) failed WebGPU pipeline creation, because WebGPU has no three-component 8/16-bit vertex formats; `makeInterleavedGeometry()` can now pad them to four components, keeping normalization and the default layout. Covered by WebGPU pixel-readback tests. [#4265](https://github.com/visgl/luma.gl/pull/4265), merged after the maintainer made the padding opt-in in review.
 - **[Lutris](https://github.com/lutris/lutris)** (Python): the MAME runner recreated an empty `~/.mame` folder on every launch, and pointed MAME at it, because `mame -createconfig` ignores `-inipath` and wrote the config to the runner folder instead; the config now stays in the runner folder, and once the runner's own `mame.ini` exists it always wins. Checked with the runner's MAME 0.258 build; the new regression test fails on the earlier commit. [#7067](https://github.com/lutris/lutris/pull/7067), merged after the change the maintainer asked for ("Thanks, this is a nice catch").
 - **[Lutris](https://github.com/lutris/lutris)** (Python): since 0.5.23 the package metadata required python-magic and protobuf although nothing imports them (libmagic goes through Lutris's own ctypes wrapper, Battle.net data through its own decoder), and python-magic can't be installed next to the file-magic module other apps need, which broke Fedora packaging. Dropped both from pyproject.toml and the build lists that mirror it; all 946 tests give the same result with the modules made unimportable. [#7073](https://github.com/lutris/lutris/pull/7073), merged as submitted.
 - **[ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt)** (Python): when fetching a tool's releases failed (a Codeberg 503 HTML page gave `JSONDecodeError`, an unreachable host `ConnectionError`), the install dialog stayed locked with its dropdowns and Install button disabled until closed; it now shows a warning naming the tool and unlocks with an empty list. New dialog tests, 192 passing. [#685](https://github.com/DavidoTek/ProtonUp-Qt/pull/685), merged as submitted.
@@ -172,7 +173,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 63 merged PRs in 14 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 64 merged PRs in 15 projects, in Rust, Python, TypeScript, C++, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
