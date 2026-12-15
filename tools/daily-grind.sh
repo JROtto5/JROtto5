@@ -20,7 +20,12 @@ cd "$REPO" && git pull -q --rebase \
 
 # 2. OSS scout (local drafts only)
 cd "$OUT"
-timeout 2700 claude -p --permission-mode bypassPermissions --model claude-opus-5-5 "$(cat "$REPO/tools/oss-scout-prompt.md")
+# 12-15: on ax1 there is no default Claude login for Dragon (that ~/.claude is ARMOR's): run on a Dragon slot via cswap
+if [ "${DRAGON_HOST:-}" = ax1 ]; then
+  ACC=$(PICK_PREFER="16 18" "$OUT/tools/bin/pick-account" strict) || { echo "scout skipped: no account with room"; echo "== done $(date +%T)"; exit 0; }
+  CL=(cswap run "$ACC" --)
+else CL=(claude); fi
+timeout 2700 "${CL[@]}" -p --permission-mode bypassPermissions --model claude-opus-5-5 "$(cat "$REPO/tools/oss-scout-prompt.md")
 
 Today is $DAY. Write the brief to $OUT/$DAY.md and any prepared work under $OUT/work/." \
   </dev/null >"$OUT/$DAY.session.log" 2>&1
