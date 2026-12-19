@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/70_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/71_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **70 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
+| **71 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): `discover_repository()` returned `None` without taking a reference, so every failed lookup dropped one reference to `None`; on Python 3.11 a loop of misses aborted the interpreter after about 6.5k calls. With the fix 2M calls run and the refcount stays flat; the new test fails on master under 3.11. [#1528](https://github.com/libgit2/pygit2/pull/1528), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): `Mailmap.resolve_signature(commit.author)` leaked on every call: the resolved signature was created with the input's owner, so it was never freed and kept the commit object alive. 500k calls grew peak memory by 53.5 MiB on master and 0.0 MiB with the fix; the new refcount test fails on master. [#1527](https://github.com/libgit2/pygit2/pull/1527), merged as submitted.
 - **[ghorg](https://github.com/gabrie30/ghorg)** (Go): `--topics` and `--github-filter-language` kept the space after each comma, so `--github-filter-language "go, rust"` compared against `" rust"` and dropped every Rust repo. Entries are now trimmed and empty ones skipped through one shared helper with the prefix filters; all 4 new test cases fail without the fix. [#731](https://github.com/gabrie30/ghorg/pull/731), merged as submitted.
 - **[ghorg](https://github.com/gabrie30/ghorg)** (Go): `--match-prefix` and `--exclude-match-prefix` used each comma-separated piece as-is, so a trailing comma (`test,`) added an empty prefix that every repo name matches: the exclude filter dropped every repo and the match filter kept every repo, and `test, lib` never matched `lib`. Entries are now trimmed and empty ones skipped; 3 of the 4 new table-test cases fail without the fix. [#730](https://github.com/gabrie30/ghorg/pull/730), merged as submitted.
@@ -179,7 +180,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 70 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 71 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
