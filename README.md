@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/73_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/74_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **73 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
+| **74 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[Lutris](https://github.com/lutris/lutris)** (Python/GTK): "Copy system info to clipboard" put the feature lines (Vulkan support, GameMode, In Flatpak, YES/NO) in the UI language, so a Persian user's bug report came out unreadable to the maintainer; the names are now marked `N_()` and translated only in the Preferences grid, so the copy is always English while the window stays translated (checked with the real `fa.po`: master copied Persian, the fix copies `Vulkan support: NO`; xgettext gives the same 16 msgids, no translation lost). Fixes a user report (#7112); two new tests fail on master. [#7114](https://github.com/lutris/lutris/pull/7114), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): `status(untracked_files="no", ignored=True)` still returned ignored files, although the docs say `ignored` has no effect then and `git status --untracked-files=no --ignored` lists none; the ignored flag is now cleared before calling libgit2 in that case. Fixes a user report (#1358); the new test fails on master. [#1530](https://github.com/libgit2/pygit2/pull/1530), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): added `Repository.merge_bases()`, which wraps `git_merge_bases()` and returns every merge base as a list, like `git merge-base --all`; `merge_base()` only gave one, so criss-cross histories had no way to get the others. Closes a user request (#1462); the result matches the git CLI and 300k calls show 0.0 MiB growth. [#1529](https://github.com/libgit2/pygit2/pull/1529), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): `discover_repository()` returned `None` without taking a reference, so every failed lookup dropped one reference to `None`; on Python 3.11 a loop of misses aborted the interpreter after about 6.5k calls. With the fix 2M calls run and the refcount stays flat; the new test fails on master under 3.11. [#1528](https://github.com/libgit2/pygit2/pull/1528), merged as submitted.
@@ -182,7 +183,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 73 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 74 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
