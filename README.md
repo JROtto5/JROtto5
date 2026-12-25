@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/77_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/78_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **77 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
+| **78 PRs merged upstream** | In 17 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[pygit2](https://github.com/libgit2/pygit2)** (C/Python typing): the stubs still typed 11 path parameters as `str` although the C code accepts `os.PathLike` (and bytes where it uses the filesystem converter), so mypy rejected `pathlib.Path` arguments that work at runtime; the annotations and C docstrings now match what the code takes, cutting mypy errors on a path-like probe from 14 to 0, with str and bytes path-like tests for each API. Follow-up the maintainer asked for after #1534. [#1537](https://github.com/libgit2/pygit2/pull/1537), merged.
 - **[pygit2](https://github.com/libgit2/pygit2)** (Python docs): the git-show recipe diffed a commit against `commit.parents[0]`, which raises `IndexError` on a root commit; a commit with no parents now diffs its tree against an empty tree (`swap=True`), and the snippet's patch matches `git show --format=` for both the root and a child commit. Fixes a user report (#1201). [#1531](https://github.com/libgit2/pygit2/pull/1531), merged as submitted.
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): the alpha test reads (vertex color alpha, map and alpha map) are now left out of the WebGPU traversal when no material is transparent or alpha tested; megakernel 13.4 → 30.5 samples/s on an opaque scene, renders identical to main pixel for pixel. [#1037](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1037), closed at first, then reopened and merged by the maintainer three weeks later ("I'm deciding to merge this one, actually. Thanks again!").
 - **[three-gpu-pathtracer](https://github.com/gkjohnson/three-gpu-pathtracer)** (WebGPU): `reset()` on the WebGPU path tracer cleared the GPU targets right away, so a frame that called several `update*()` methods paid for every set of clears; the clears are now deferred to the next render, so five reset-triggering calls in one frame dispatch 2 clears instead of 10, while the sample count still reads 0 at once and renders match main pixel for pixel. [#1076](https://github.com/gkjohnson/three-gpu-pathtracer/pull/1076), merged as submitted ("Thanks!").
@@ -186,7 +187,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 77 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 78 merged PRs in 17 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
