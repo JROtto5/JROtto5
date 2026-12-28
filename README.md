@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/80_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/81_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **80 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
+| **81 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
 | **3,030 PRs · 88% merged** | The past year on GitHub: 6.2k commits across 41 repos, 242 active days |
 | **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -87,6 +87,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[MangoHud](https://github.com/flightlessmango/MangoHud)** (C++, Linux performance overlay): under a comma-decimal locale (e.g. de_DE with `setlocale(LC_ALL, "")`), the HUD showed AVG but silently dropped the 1% / 0.1% lows, because `std::stof` read "0.01" as 0, and the log summary wrote 16 values under its 19 headers, shifting every column after them; the metrics now parse with the classic-locale parser the config already uses, so all 19 summary fields line up again. Part of #2110. [#2232](https://github.com/flightlessmango/MangoHud/pull/2232)
 - **[ludusavi](https://github.com/mtkennerly/ludusavi)** (Rust, game save backup): with `scan.redirectWine` on, a restore scan panicked (exit 101) whenever the backup held a game whose title had since been renamed in the manifest; the generic launcher scan now treats a missing title like a game without `installDir` instead of indexing the manifest blindly, with a unit test built from the issue's names that panics on master. Fixes a user report (#712); merged the same day it opened, with a patch release promised for it. [#714](https://github.com/mtkennerly/ludusavi/pull/714)
 - **[Sunshine](https://github.com/SunshineStream/Sunshine)** (C++, Linux audio): a `sink-sunshine-*` null sink defined natively in PipeWire has no owner module, so Sunshine counted it but still loaded a duplicate `module-null-sink` (6 sinks instead of 3) and captured audio from the host sink's monitor; listed sinks are now reused as they are and only missing ones are loaded, with new sink-discovery tests that run without a PulseAudio server. Addresses a user report (#5985). [#6145](https://github.com/SunshineStream/Sunshine/pull/6145)
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python typing): the stubs still typed the remaining path parameters (13 APIs, incl. `status_file` and `submodules.add`) as `str` although the C code accepts `os.PathLike` (and bytes where it uses the filesystem converter), so mypy rejected `pathlib.Path` arguments that work at runtime; the annotations and C docstrings now match what the code takes, cutting mypy errors on a path-like probe from 14 to 0, with str and bytes path-like tests for each API. Follow-up the maintainer asked for after #1534. [#1537](https://github.com/libgit2/pygit2/pull/1537), merged.
@@ -189,7 +190,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 80 merged PRs in 19 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 81 merged PRs in 19 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
