@@ -9,7 +9,7 @@ CARDS = [
   ("crucible", "CRUCIBLE", "Evidence-first AI PR reviewer: a different-model reviewer, a pass that tries to disprove every finding, commit-pinned verdicts.", "Python · Claude · gh", "Python", "◆ NEW", TEAL),
   ("dragon-front", "DRAGON FRONT", "Browser FPS with my own authoritative netcode server: 94k lines, 20 maps, campaign, Steamworks.", "Three.js · Node netcode", "JavaScript", "◆ FLAGSHIP", PINK),
   ("dot-universe", "DOT UNIVERSE", "Roguelike shooter + idle game on one account, with cross-game progression and global leaderboards.", "Next.js · Phaser 3 · Supabase", "TypeScript", "▶ PLAY", TEAL),
-  ("nfl-edge", "THE EDGE BOARD", "Sports forecasting with ~30 measured signals, its own power ratings and a public, auto-graded track record.", "Vercel · cron · web push", "JavaScript", "● LIVE", PINK),
+  ("nfl-edge", "THE EDGE BOARD", "NFL + college picks with live DK/FD prices, search, a parlay maker and an honest, auto-graded record.", "Vercel · cron · web push", "JavaScript", "● LIVE", PINK),
   ("draft-war-room", "DRAFT WAR ROOM", "Fantasy decision cockpit: Monte Carlo odds, start/sit consensus, waiver radar, live injuries.", "Zero-build PWA · Vercel · MIT", "JavaScript", "● LIVE", PINK),
   ("sith-os", "SITH OS", "My own Arch Linux distro: archiso + Calamares installer, ~240 packages, themed from boot to terminal.", "archiso · KDE Plasma · Calamares", "Shell", "⬡ DISTRO", TEAL),
   ("neon-spin", "NEON SPIN", "Idle/incremental game in one HTML file: up to 7 reels, 40 upgrades, 39 achievements, prestige.", "Vanilla JS · GitHub Pages", "HTML", "▶ PLAY", TEAL),
