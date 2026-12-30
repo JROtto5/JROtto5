@@ -12,7 +12,7 @@
 <rect x="28" y="26" width="4" height="26" fill="#ff2e63" filter="url(#g)"/>
 <text x="42" y="48" class="t">THE EDGE BOARD</text>
 <text x="532" y="44" class="m" text-anchor="end" fill="#ff2e63">● LIVE</text>
-<text x="28" y="86" class="d">Sports forecasting with ~30 measured signals, its own</text><text x="28" y="107" class="d">power ratings and a public, auto-graded track record.</text>
+<text x="28" y="86" class="d">NFL + college picks with live DK/FD prices, search, a</text><text x="28" y="107" class="d">parlay maker and an honest, auto-graded record.</text>
 <path d="M28 138H532" stroke="#ffffff" stroke-opacity=".08"/>
 <circle cx="34" cy="161" r="6" fill="#f1e05a"/>
 <text x="48" y="165" class="m" fill="#d6d8e2">JAVASCRIPT</text>

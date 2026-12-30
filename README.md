@@ -227,17 +227,17 @@ I design, evaluate and release an AI code reviewer. Changes are measured against
 <td width="62%" valign="top">
 
 ### 📊 [The Edge Board](https://nfl-edge-kappa.vercel.app) · [source](https://github.com/JROtto5/nfl-edge)
-A just-for-fun project: public NFL and college football picks with a **self-grading track record**. Picks only, no betting service. It's an installable PWA.
-- **~30 measured signals** (weather, role-weighted injuries, line movement, rest, live in-game pace), combined by evidence weight. When signals conflict, the board shows the conflict instead of hiding it.
-- **Its own model**: least-squares power ratings blended with a matchup model and adjusted for injuries.
-- **Audited record**: every prediction is frozen when published and graded against the final score and closing line, with a per-signal self-audit.
-- **It abstains** when no signal clears the threshold, instead of ranking the least-bad option.
+A just-for-fun project: **every NFL and college play coming up**, with the best DraftKings/FanDuel price, in one clean list. Picks only, no betting service. It's an installable PWA that works offline.
+- **One list, one card**: spreads, totals, moneylines and player TDs, split into plays and leans, with search by team, player or market ("niners", "cfp" and "kansas city" all work).
+- **Its own model**: least-squares power ratings blended with a matchup model, adjusted for weather, injuries, rest and line movement. College percentages are shown **calibrated**, because the raw model was overconfident.
+- **Honest record**: every pick is frozen when published and graded against the final score and the closing line. The headline is the fair test since the rules were set, not the flattering replay.
+- **Parlay maker**, a price-change log, and an abstain rule: no play when no signal clears the bar.
 
-<sub>JS · Vercel serverless + cron grading · Vercel Blob · web push · MIT</sub>
+<sub>JS · Vercel serverless + cron grading · Vercel Blob · web push · Lighthouse 100 performance on mobile · MIT</sub>
 
 </td>
 <td width="38%" valign="top">
-<img src="assets/edge-power.jpg" width="100%" alt="The Edge Board: model power ratings">
+<a href="https://nfl-edge-kappa.vercel.app"><img src="assets/edge-plays.jpg" width="100%" alt="The Edge Board: upcoming plays with DraftKings and FanDuel prices"></a>
 </td>
 </tr>
 </table>
@@ -246,7 +246,6 @@ A just-for-fun project: public NFL and college football picks with a **self-grad
 
 **🏈 [Draft War Room](https://github.com/JROtto5/draft-war-room)**: a fantasy-football decision tool. It runs Monte Carlo survival and title odds, builds a start/sit consensus across three providers, and has a waiver radar and trade sims. It's an MIT-licensed, zero-build PWA that auto-deploys to Vercel.
 
-**✂️ Clipper**: paste a video link and get vertical, captioned highlight Shorts. Claude picks the moments from the transcript, FFmpeg renders them, and the YouTube Data API uploads them as drafts. Re-runs are idempotent and cached.
 
 ---
 
