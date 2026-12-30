@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
-  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/85_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/86_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://dragon-front-delta-one.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY_THE_BETA-DRAGON_FRONT-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
@@ -18,7 +18,7 @@
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **85 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
+| **86 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
 | **Day job** | AI & automation developer |
 | **Built for fun** | [The Edge Board](#products--tools) (live NFL + college picks), [Draft War Room](https://github.com/JROtto5/draft-war-room), [Sith OS](#linux), and [Dragon Front](#dragon-front), a browser FPS with a [playable web beta](https://dragon-front-delta-one.vercel.app/) |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
@@ -89,6 +89,7 @@ pipx install git+https://github.com/JROtto5/crucible
 
 <!-- New merged PRs go at the TOP of this list (lane-prompt "MERGED -> PROFILE"). Add one to Highlights only if it beats one there. -->
 
+- **[ghorg](https://github.com/gabrie30/ghorg)** (Go): `ghorg reclone --list` printed each `cmd:` line with the `-t`/`--token` value in plain text; the list now goes through the same token masking as the reclone run, with a new test that fails without the fix. Follow-up to #745. [#759](https://github.com/gabrie30/ghorg/pull/759), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): when a Python filter's `check()` raised `Passthrough`, the `Filter` instance built for the check was never freed, because libgit2 never calls `cleanup` for a filter that passes through; 210k `load_filter_list()` calls left all 210k instances alive (max RSS 31 → 59 MB on 3.11). The passthrough path now shares the existing cleanup, none stay alive and RSS stays flat; the new `WeakSet` test fails on master. [#1551](https://github.com/libgit2/pygit2/pull/1551), merged as submitted.
 - **[pygit2](https://github.com/libgit2/pygit2)** (C/Python): `Filter.check()` stored `None` for unset attributes with `PyList_SetItem()`, which steals a reference, without taking one first, so every check dropped a reference to `None`; Python 3.12+ hides it (immortal `None`), but on 3.11 a loop loading a filter list aborted the interpreter with `deallocating None` after about 6.7k calls. With the missing incref, 200k calls run with a flat refcount; the new test fails on master under 3.11. [#1544](https://github.com/libgit2/pygit2/pull/1544), merged as submitted.
 - **[ghorg](https://github.com/gabrie30/ghorg)** (Go): the reclone log masked the token only for the exact strings `-t=`, `-t `, `--token=` and `--token `, so `-t  TOKEN` (two spaces) or `-tTOKEN` printed the token in full, an org name ending in `-t` was taken for the flag, and a second token flag stayed unmasked. One regex now matches `-t`/`--token` at the start of a word in every form pflag accepts and masks every occurrence; all 5 new test cases fail without the fix. [#745](https://github.com/gabrie30/ghorg/pull/745), merged as submitted.
@@ -187,7 +188,7 @@ pipx install git+https://github.com/JROtto5/crucible
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
 
-**Open-source contributor** · 85 merged PRs in 19 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
+**Open-source contributor** · 86 merged PRs in 19 projects, in Rust, Python, TypeScript, C++, C, Go, Elixir and WGSL: [all of them above](#selected-open-source-contributions).
 
 
 **Education:** University of Dayton, B.S.B.A. in Accounting, 2023
