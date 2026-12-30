@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="JROtto5: product engineer. AI dev tooling, data platforms, open source, Linux." width="100%">
+  <img src="assets/banner.svg" alt="JROtto5: Developer · AI &amp; Automation Specialist. AI tooling, automation, open source, Linux." width="100%">
 </p>
 
 <p align="center">
-  <b>I'm a product engineer who builds production systems end to end: AI developer tooling, data platforms on Postgres and AWS, and the apps on top.</b><br>
+  <b>Developer · AI &amp; Automation Specialist</b><br>
+  I build AI tooling and automation end to end, from the agent to the database to the app on top.<br>
   I maintain <a href="https://github.com/JROtto5/crucible">crucible</a>, an open-source AI code reviewer, and I fix bugs in the open-source tools I use every day.
 </p>
 
@@ -11,13 +12,15 @@
   <a href="https://github.com/JROtto5/crucible"><img src="https://img.shields.io/badge/crucible-AI_PR_reviewer-f97316?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="#selected-open-source-contributions"><img src="https://img.shields.io/badge/85_PRs-merged_upstream-2ea043?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://nfl-edge-kappa.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-THE_EDGE_BOARD-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="https://dragon-front-delta-one.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY_THE_BETA-DRAGON_FRONT-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 | | |
 |---|---|
 | **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
 | **85 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
-| **Production platform** | By day I build and run a production compliance platform (Postgres, AWS Lambda, TypeScript/React) and lead the engineering team's AI tooling |
+| **Day job** | AI & automation developer |
+| **Built for fun** | [The Edge Board](#products--tools) (live NFL + college picks), [Draft War Room](https://github.com/JROtto5/draft-war-room), [Sith OS](#linux), and [Dragon Front](#dragon-front), a browser FPS with a [playable web beta](https://dragon-front-delta-one.vercel.app/) |
 | **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
 
 <p align="center">
@@ -177,18 +180,9 @@ pipx install git+https://github.com/JROtto5/crucible
 
 ## Experience
 
-**Developer, Automation & AI · a SaaS telecom company** · May 2025 – present
-<sub>A team of 10 in a company of about 50.</sub>
-- Designed and run a production compliance and remediation platform on Postgres (Supabase) and AWS Lambda. The business rules live in one place, database functions behind row-level security, and every web app, scheduled job, partner integration and customer email is a thin client of them.
-- Built and operate the serverless back end: Python Lambdas on AWS SAM, EventBridge schedules, SQS fan-out queues and CloudWatch alarms that page on-call. Deploys are release-driven through GitHub Actions, and migrations apply from CI.
-- Led the AI tooling rollout for the engineering team: an AI code-review service that reviews every pull request across the company's repositories, an AI visual-QA tool that tests a PR in a disposable copy of the app and returns before/after screenshots, and an agent build pipeline that writes, tests and reviews code behind human approval gates.
-- Built MCP (Model Context Protocol) servers so partners, staff and AI agents can query the platform safely, with scoped, revocable, read-only keys. Each tool relays a database function instead of re-implementing the logic.
-- Own the React/TypeScript operations dashboard the support team uses daily, and a partner-facing REST API with an OpenAPI contract and drift checks in CI. I also lead on-call and incident response: alerting, runbooks and write-ups with durable fixes.
+**Day job:** AI & automation developer · May 2025 – present. <sub>Proprietary work, so no details here; glad to talk about it in person.</sub>
 
-<sub>Proprietary work, so no internals here. I'm glad to talk about it in person.</sub>
-
-**Financial audit · PwC** · 2024 – May 2025
-- Financial statement audits of the Federal Reserve Bank of Cincinnati: every quarterly audit and the year-end audit from 2024 until May 2025.
+**Before that:** financial audit at PwC, 2024 – May 2025.
 
 **Open-source maintainer · [crucible](https://github.com/JROtto5/crucible)**
 I design, evaluate and release an AI code reviewer. Changes are measured against a labelled bug eval and a public review benchmark with bars I set before each run, and the results go in the open, wins and losses alike.
@@ -233,7 +227,7 @@ I design, evaluate and release an AI code reviewer. Changes are measured against
 <td width="62%" valign="top">
 
 ### 📊 [The Edge Board](https://nfl-edge-kappa.vercel.app) · [source](https://github.com/JROtto5/nfl-edge)
-A sports forecasting system for the NFL and college football with a **public, self-grading track record**. It's an installable PWA.
+A just-for-fun project: public NFL and college football picks with a **self-grading track record**. Picks only, no betting service. It's an installable PWA.
 - **~30 measured signals** (weather, role-weighted injuries, line movement, rest, live in-game pace), combined by evidence weight. When signals conflict, the board shows the conflict instead of hiding it.
 - **Its own model**: least-squares power ratings blended with a matchup model and adjusted for injuries.
 - **Audited record**: every prediction is frozen when published and graded against the final score and closing line, with a per-signal self-audit.
@@ -272,6 +266,7 @@ What I build for fun: a browser FPS with its own multiplayer server, browser gam
 <p align="center">
   <a href="https://www.dotslayer.live"><img src="https://img.shields.io/badge/▶_PLAY-DOTSLAYER-00c8ff?style=for-the-badge&labelColor=0b0b12"></a>
   <a href="https://jrotto5.github.io/neon-spin/"><img src="https://img.shields.io/badge/▶_PLAY-NEON_SPIN-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="https://dragon-front-delta-one.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY-DRAGON_FRONT_BETA-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
 <p align="center">
@@ -286,7 +281,12 @@ What I build for fun: a browser FPS with its own multiplayer server, browser gam
   <img src="assets/dragon-front-trailer.webp" alt="Dragon Front trailer: Forbidden Court, Neon Kowloon, Great Wall Pass" width="100%">
 </p>
 
-**A fast, boots-on-the-ground military FPS that runs in the browser.** Jade Dragons vs Crimson Tigers, 2049. It has Steamworks integration, is in pre-release, and its source stays private until launch. There's no engine: Three.js plus plain ES modules, so I own the render loop and the network loop.
+<p align="center">
+  <a href="https://dragon-front-delta-one.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY_THE_WEB_BETA-in_your_browser-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
+  <a href="https://github.com/JROtto5/dragon-front-releases"><img src="https://img.shields.io/badge/RELEASES-dragon--front--releases-2ef2c8?style=for-the-badge&labelColor=0b0b12"></a>
+</p>
+
+**A fast, boots-on-the-ground military FPS that runs in the browser.** Jade Dragons vs Crimson Tigers, 2049. It has Steamworks integration and a [web beta you can play now](https://dragon-front-delta-one.vercel.app/); builds and notes are in [dragon-front-releases](https://github.com/JROtto5/dragon-front-releases), and the source stays private until launch. There's no engine: Three.js plus plain ES modules, so I own the render loop and the network loop.
 
 | | |
 |---|---|
@@ -338,5 +338,5 @@ A **4-minute animated short** where every frame is drawn in Python (pycairo + nu
 
 ---
 <p align="center">
-  <b>Open to product engineering, platform and game dev roles.</b> I'm happy to walk through crucible, my upstream work or any architecture above.
+  <b>Developer · AI &amp; Automation Specialist.</b> Open to AI, automation, platform and game dev roles. I'm happy to walk through crucible, my upstream work or any architecture above.
 </p>
