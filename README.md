@@ -15,13 +15,13 @@
   <a href="https://dragon-front-delta-one.vercel.app/"><img src="https://img.shields.io/badge/▶_PLAY_THE_BETA-DRAGON_FRONT-ff2e63?style=for-the-badge&labelColor=0b0b12"></a>
 </p>
 
-| | |
-|---|---|
-| **crucible v0.5** | **[crucible](#crucible)**, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it |
-| **87 PRs merged upstream** | In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports |
-| **Day job** | AI & automation developer |
-| **Built for fun** | [The Edge Board](#products--tools) (live NFL + college picks), [Draft War Room](https://github.com/JROtto5/draft-war-room), [Sith OS](#linux), and [Dragon Front](#dragon-front), a browser FPS with a [playable web beta](https://dragon-front-delta-one.vercel.app/) |
-| **Stack** | Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux |
+<table>
+<tr><td><b>crucible v0.5</b></td><td><b><a href="#crucible">crucible</a></b>, the open-source AI PR reviewer I build and maintain: every finding has to survive an attempt to disprove it before anyone reads it</td></tr>
+<tr><td><b>87 PRs merged upstream</b></td><td>In 19 open-source projects (three-mesh-bvh, three-gpu-pathtracer, Lutris, MangoHud, MapLibre, Supavisor, colyseus, ProtonUp-Qt, GitPython, RustNet, pnpm, tox, atuin, pest, luma.gl, ghorg, pygit2, Sunshine, ludusavi), plus 5 fixes maintainers built from my reports</td></tr>
+<tr><td><b>Day job</b></td><td>AI &amp; automation developer</td></tr>
+<tr><td><b>Built for fun</b></td><td><a href="#products--tools">The Edge Board</a> (live NFL + college picks), <a href="https://github.com/JROtto5/draft-war-room">Draft War Room</a>, <a href="#linux">Sith OS</a>, and <a href="#dragon-front">Dragon Front</a>, a browser FPS with a <a href="https://dragon-front-delta-one.vercel.app/">playable web beta</a></td></tr>
+<tr><td><b>Stack</b></td><td>Python · TypeScript/JavaScript · Rust · SQL/Postgres · AWS · Three.js/WebGPU · Linux</td></tr>
+</table>
 
 <p align="center">
   <b><a href="#crucible">crucible</a></b> ·
@@ -289,16 +289,16 @@ What I build for fun: a browser FPS with its own multiplayer server, browser gam
 
 **A fast, boots-on-the-ground military FPS that runs in the browser.** Jade Dragons vs Crimson Tigers, 2049. It has Steamworks integration and a [web beta you can play now](https://dragon-front-delta-one.vercel.app/); builds and notes are in [dragon-front-releases](https://github.com/JROtto5/dragon-front-releases), and the source stays private until launch. There's no engine: Three.js plus plain ES modules, so I own the render loop and the network loop.
 
-| | |
-|---|---|
-| 📈 **Scale** | **1,190+ commits · 324 modules · 94k lines of JS · 150 test scripts** · 35 design docs (art bible, balance, campaign scripts, store page, release checklist) |
-| 🌐 **Netcode** | My own **authoritative Node match server** (~5k lines): binary delta-snapshot codec, client prediction, lag compensation, lobby host hand-off, server browser, parties, spectator/caster mode, bot backfill, and a packaged dedicated server |
-| 🎮 **Content** | 10-mission campaign with cutscenes · **20 maps** · 52 weapons · Domination, Hardpoint, S&D, CTF, Gun Game, Infected, Gunfight 2v2 · Ranked seasons · **Dynasty Defense** co-op horde · **Ground War**: 20v20 with bot backfill, five flags, vehicles |
-| 🤖 **AI** | Squad-level bot director (attack/defend orders) and per-bot LOD (frustum + distance tiers) for 40-combatant Ground War matches |
-| ✨ **Rendering** | Custom post pipeline (GTAO, bloom, SMAA, color grade), procedural PBR textures, HDRI lighting, per-map weather |
-| 🕹️ **Platforms** | Gamepad with aim assist and rumble · Steamworks, Workshop and Steam Input · Steam Deck mode · touch controls for phones |
-| 🧪 **Quality** | Headless bots that play matches and screenshot them · map validators · perf harnesses · a deterministic trailer pipeline (the clip above is its output) |
-| 📜 **Licensing** | Every third-party asset is logged with its source and license, with CC0/CC BY credits in game |
+<table>
+<tr><td>📈 <b>Scale</b></td><td><b>1,190+ commits · 324 modules · 94k lines of JS · 150 test scripts</b> · 35 design docs (art bible, balance, campaign scripts, store page, release checklist)</td></tr>
+<tr><td>🌐 <b>Netcode</b></td><td>My own <b>authoritative Node match server</b> (~5k lines): binary delta-snapshot codec, client prediction, lag compensation, lobby host hand-off, server browser, parties, spectator/caster mode, bot backfill, and a packaged dedicated server</td></tr>
+<tr><td>🎮 <b>Content</b></td><td>10-mission campaign with cutscenes · <b>20 maps</b> · 52 weapons · Domination, Hardpoint, S&amp;D, CTF, Gun Game, Infected, Gunfight 2v2 · Ranked seasons · <b>Dynasty Defense</b> co-op horde · <b>Ground War</b>: 20v20 with bot backfill, five flags, vehicles</td></tr>
+<tr><td>🤖 <b>AI</b></td><td>Squad-level bot director (attack/defend orders) and per-bot LOD (frustum + distance tiers) for 40-combatant Ground War matches</td></tr>
+<tr><td>✨ <b>Rendering</b></td><td>Custom post pipeline (GTAO, bloom, SMAA, color grade), procedural PBR textures, HDRI lighting, per-map weather</td></tr>
+<tr><td>🕹️ <b>Platforms</b></td><td>Gamepad with aim assist and rumble · Steamworks, Workshop and Steam Input · Steam Deck mode · touch controls for phones</td></tr>
+<tr><td>🧪 <b>Quality</b></td><td>Headless bots that play matches and screenshot them · map validators · perf harnesses · a deterministic trailer pipeline (the clip above is its output)</td></tr>
+<tr><td>📜 <b>Licensing</b></td><td>Every third-party asset is logged with its source and license, with CC0/CC BY credits in game</td></tr>
+</table>
 
 <p align="center">
   <img src="assets/dragon-front-keyart.jpg" width="98.5%" alt="Dragon Front key art">
